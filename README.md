@@ -1,6 +1,6 @@
 # Sydney Short Stays: Where Should a Property Company Look First?
 
-**Google Data Analytics Capstone, Case Study 3** | Python, pandas, Power BI, DAX | Md Sojol Hossain
+**Capstone Case Study 3, Google Data Analytics Professional Certificate on Coursera** | Python, pandas, Power BI, DAX | Md Sojol Hossain
 
 A fictional property company wants to offer short stays in Sydney. It asked one question: **which areas and home sizes should we look at first?** I used real Airbnb listing data to find out.
 
